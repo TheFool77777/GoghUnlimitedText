@@ -1,103 +1,110 @@
 # GoghUnlimitedText
 
-**gogh: Focus with Your Avatar** のチャット、プロフィール、ミッションの入力欄にある文字数制限を解除する非公式 MelonLoader mod です。
+> gogh で文字を自由に入力。
+> チャット、プロフィール、タスクの文字数制限を気にせず入力できます。
 
-gogh、MelonLoader、Unity、ゲーム本体のファイルは含まれていません。
+[![Latest Release](https://img.shields.io/github/v/release/TheFool77777/GoghUnlimitedText?display_name=tag&style=flat-square)](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/TheFool77777/GoghUnlimitedText/total?style=flat-square)](https://github.com/TheFool77777/GoghUnlimitedText/releases)
+[![License](https://img.shields.io/badge/license-MIT-6f42c1?style=flat-square)](LICENSE)
+
+**[ZIPをダウンロード](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip)　·　[すべてのリリースを見る](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest)**
+
+![GoghUnlimitedText の使用画面](docs/cover.png)
+
+このように、ゲーム本来の文字数制限で入力が途中で止まらなくなります。
+
+実際のゲーム画面：
+
+![ゲーム内の文字入力欄](docs/demo.png)
 
 [繁體中文](README.md) · [简体中文](README.zh-CN.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-## 機能
+## これは何？
 
-- TMP / uGUI の `characterLimit` を解除します。
-- チャット入力欄が初期化されるときに再設定される制限を解除します。
-- ミッション入力欄の長さチェックと自動短縮を無効にします。
-- 2 秒ごとに新しいシーンの入力欄を確認します。
+GoghUnlimitedText は **gogh: Focus with Your Avatar** 用の文字入力 mod です。
 
-これはクライアント側の入力制限だけを解除します。サーバーが長すぎるメッセージを拒否する場合があり、文字が画面の表示範囲を超えることもあります。
+MelonLoader をインストールし、`GoghUnlimitedText.dll` を `Mods` に入れてゲームを起動するだけで使えます。
+
+## インストール方法
+
+### Step 1：MelonLoader をインストール
+
+1. [MelonLoader 公式インストーラーのダウンロードページ](https://github.com/LavaGang/MelonLoader.Installer/releases)を開きます。
+2. インストーラーをダウンロードして起動します。
+3. gogh の `gogh.exe` を選択します。
+4. **MelonLoader 0.7.3** を選び、**Install** をクリックします。
+
+### Step 2：ゲームを一度起動
+
+Steam から gogh を起動し、ゲームのメイン画面が表示されたら終了します。
+
+これで `Mods` フォルダーが自動的に作成されます。
+
+### Step 3：DLL を入れる
+
+1. [GoghUnlimitedText Releases](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest) から `GoghUnlimitedText.zip` をダウンロードします。
+2. ZIP を解凍します。
+3. 中にある `GoghUnlimitedText.dll` を gogh の `Mods` フォルダーに入れます。
+4. もう一度ゲームを起動すれば完了です。
+
+ゲームフォルダーは Steam から開けます：
+
+**ライブラリ → gogh を右クリック → 管理 → ローカルファイルを閲覧**
+
+ファイルの場所は次のようになります：
+
+```text
+gogh フォルダー\Mods\GoghUnlimitedText.dll
+```
 
 ## ダウンロード
 
-[Releases](https://github.com/TheFool77777/GoghUnlimitedText/releases) から最新の `GoghUnlimitedText.zip` をダウンロードしてください。
+- [最新 ZIP をダウンロード](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip)
+- [DLL をダウンロード](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.dll)
+- [MelonLoader インストーラー](https://github.com/LavaGang/MelonLoader.Installer/releases)
 
-通常のインストールに必要なのは ZIP 内の `GoghUnlimitedText.dll` だけです。`Source code` の ZIP はインストールに使用しないでください。また、DLL を `Plugins` に入れないでください。
+## 動作確認
 
-## インストール（Windows / Steam）
+ゲームを起動し、チャット、プロフィール、タスクの入力欄に長い文章を入力してください。途中で切れなければ成功です。
 
-### 1. gogh のフォルダーを開く
-
-Steam ライブラリで **gogh: Focus with Your Avatar** を右クリックし、「管理」→「ローカルファイルを閲覧」を選びます。`gogh.exe` があるフォルダーがゲームフォルダーです。
-
-### 2. MelonLoader をインストールする
-
-初心者には公式インストーラーがおすすめです。
-
-1. [MelonLoader Installer Releases](https://github.com/LavaGang/MelonLoader.Installer/releases) から公式インストーラーをダウンロードします。
-2. gogh を完全に終了します。
-3. インストーラーを起動し、`gogh.exe` を選択します。
-4. MelonLoader `0.7.3` を選び、「Install」を押します。
-5. 完了したらインストーラーを閉じます。
-
-公式ページ：[MelonLoader Installer](https://github.com/LavaGang/MelonLoader.Installer/releases) / [MelonLoader Releases](https://github.com/LavaGang/MelonLoader/releases)
-
-インストーラーが使えない場合は `v0.7.3` のアーカイブをダウンロードし、中の `MelonLoader` フォルダー、`version.dll`、`dobby.dll` を `gogh.exe` と同じ場所に展開します。
-
-### 3. gogh を一度起動する
-
-Steam から gogh を起動し、メインメニューが表示されるまで待ちます。10 秒ほど待ってから通常どおり終了してください。初回起動が遅いのは正常です。MelonLoader が `Mods`、`UserData`、ログ、IL2CPP 関連フォルダーを作成します。
-
-### 4. mod を入れる
-
-ゲームフォルダー内の `Mods` を開き、Release ZIP から `GoghUnlimitedText.dll` をコピーします。
-
-```text
-gogh.exe
-Mods\GoghUnlimitedText.dll
-MelonLoader\
-UserData\
-```
-
-`Plugins`、`UserLibs`、`gogh_Data` には入れないでください。
-
-### 5. 読み込みを確認する
-
-もう一度 gogh を起動し、`MelonLoader\Logs\` の最新ログを開きます。次の行を検索してください。
+`MelonLoader\Logs` を開き、次の行を検索しても確認できます：
 
 ```text
 GoghUnlimitedText 0.1.0 loaded.
 ```
 
-この行があれば読み込み成功です。
+## よくある質問
 
-## 設定
+### Mods フォルダーが見つかりません
 
-設定ファイルは通常 `UserData\MelonPreferences.cfg` です。
+MelonLoader を入れた状態でゲームを一度起動し、メイン画面まで進んで終了してください。自動的に作成されます。
 
-```toml
-[GoghUnlimitedText]
-Enabled = true
-VerboseLog = false
+### インストールしたのに動きません
+
+次の場所に DLL があるか確認してください：
+
+```text
+Mods\GoghUnlimitedText.dll
 ```
 
-`Enabled = false` で無効化できます。`VerboseLog = true` はトラブル調査のときだけ使用してください。
+確認後、ゲームをもう一度起動してください。
 
-## 削除とトラブルシューティング
+### 入力欄の大きさが変わりません
 
-ゲームを終了して `Mods\GoghUnlimitedText.dll` を削除すれば mod を削除できます。MelonLoader まで削除する必要はありません。
+この mod は入力できる文字数を増やします。ゲーム本来の入力欄の大きさはそのままですが、文章全体を入力できます。
 
-動作しない場合は DLL が `Mods` にあるか、MelonLoader を一度起動したか、最新ログに `GoghUnlimitedText` があるかを確認してください。クラッシュした場合はまず DLL を削除し、パスワードや個人情報を含めずにログを Issue へ添付してください。
+## アンインストール
 
-ゲームのアップデートで内部クラス名が変わると、mod の更新が必要になることがあります。動作確認済みは gogh `3.2.3` と MelonLoader `0.7.3` です。
+ゲームを終了して、次のファイルを削除してください：
 
-## ソースからビルドする
-
-Windows、.NET 8 SDK、MelonLoader を導入した gogh、そして gogh の初回起動が必要です。`Gogh.props.example` を `Gogh.props` にコピーしてゲームフォルダーを設定し、次を実行します。
-
-```powershell
-dotnet build GoghUnlimitedText.csproj -c Release
+```text
+Mods\GoghUnlimitedText.dll
 ```
 
-DLL は `bin\Release\GoghUnlimitedText.dll` に生成されます。
+## 作者
+
+**TheFool77777**
 
 ## ライセンス
 
-MIT License。詳しくは [LICENSE](LICENSE) を確認してください。MelonLoader は必ず公式プロジェクトからダウンロードしてください。
+[MIT License](LICENSE)

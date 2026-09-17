@@ -1,110 +1,110 @@
 # GoghUnlimitedText
 
-An unofficial MelonLoader mod that removes the character limits from text fields in **gogh: Focus with Your Avatar**.
+> Type freely in gogh.
+> Chat, profiles, and tasks are no longer stopped by the game's built-in text limit.
 
-It targets chat, profile, and mission input fields. It does not include gogh, MelonLoader, Unity files, or any other game files.
+[![Latest Release](https://img.shields.io/github/v/release/TheFool77777/GoghUnlimitedText?display_name=tag&style=flat-square)](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/TheFool77777/GoghUnlimitedText/total?style=flat-square)](https://github.com/TheFool77777/GoghUnlimitedText/releases)
+[![License](https://img.shields.io/badge/license-MIT-6f42c1?style=flat-square)](LICENSE)
+
+**[Download ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip)　·　[View all releases](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest)**
+
+![GoghUnlimitedText in use](docs/cover.png)
+
+This is the result: the text field keeps accepting your full message instead of stopping at the original character limit.
+
+Actual in-game view:
+
+![In-game text input field](docs/demo.png)
 
 [繁體中文](README.md) · [简体中文](README.zh-CN.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-## What it does
+## What is it?
 
-- Removes TMP and uGUI `characterLimit` values.
-- Stops gogh from applying a new limit when a chat field is initialized.
-- Prevents the mission input from rejecting or shortening long strings.
-- Scans every two seconds so fields created by later scenes are also handled.
+GoghUnlimitedText is a small text-input mod for **gogh: Focus with Your Avatar**.
 
-This removes client-side input limits only. The server may still reject very long messages, and text can extend beyond the visible UI area.
+Install MelonLoader, place `GoghUnlimitedText.dll` in `Mods`, and launch the game. That is all.
 
-## Download
+## Installation
 
-Download the latest `GoghUnlimitedText.zip` from [Releases](https://github.com/TheFool77777/GoghUnlimitedText/releases).
+### Step 1: Install MelonLoader
 
-For normal installation, you only need `GoghUnlimitedText.dll` from the ZIP. Do not install the `Source code` archive, and do not put the DLL in `Plugins`.
+1. Open the [official MelonLoader Installer downloads](https://github.com/LavaGang/MelonLoader.Installer/releases).
+2. Download and open the installer.
+3. Select gogh's `gogh.exe`.
+4. Choose **MelonLoader 0.7.3** and click **Install**.
 
-## Installation (Windows / Steam)
+### Step 2: Launch the game once
 
-### 1. Find the gogh folder
+Launch gogh from Steam, wait for the main screen, then close the game.
 
-In Steam Library, right-click **gogh: Focus with Your Avatar** → **Manage** → **Browse local files**. The correct folder contains `gogh.exe`.
+This creates the `Mods` folder automatically.
 
-### 2. Install MelonLoader
+### Step 3: Add the DLL
 
-The easiest method is the official installer:
+1. Open the [GoghUnlimitedText Releases](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest) page and download `GoghUnlimitedText.zip`.
+2. Extract the ZIP.
+3. Copy `GoghUnlimitedText.dll` into gogh's `Mods` folder.
+4. Launch the game again. Done.
 
-1. Download the latest installer from [MelonLoader Installer Releases](https://github.com/LavaGang/MelonLoader.Installer/releases).
-2. Close gogh completely.
-3. Run the installer and select `gogh.exe`.
-4. Select MelonLoader `0.7.3` and click **Install**.
-5. Close the installer when it finishes.
+Find the game folder from Steam:
 
-Official download pages:
+**Library → right-click gogh → Manage → Browse local files**
 
-- [MelonLoader Installer](https://github.com/LavaGang/MelonLoader.Installer/releases)
-- [MelonLoader Releases](https://github.com/LavaGang/MelonLoader/releases)
-
-If the installer does not work, download the `v0.7.3` archive and extract its `MelonLoader` folder, `version.dll`, and `dobby.dll` beside `gogh.exe`. The installer is recommended for beginners.
-
-### 3. Launch gogh once
-
-Start gogh from Steam, wait until the main menu appears, wait about 10 seconds, and close the game normally. MelonLoader will generate the `Mods`, `UserData`, log, and IL2CPP folders. A slow first launch is normal.
-
-### 4. Install the mod
-
-Open the `Mods` folder beside `gogh.exe` and copy `GoghUnlimitedText.dll` into it:
+The final path should look like this:
 
 ```text
-gogh.exe
-Mods\GoghUnlimitedText.dll
-MelonLoader\
-UserData\
+gogh folder\Mods\GoghUnlimitedText.dll
 ```
 
-Do not put it in `Plugins`, `UserLibs`, or `gogh_Data`.
+## Downloads
 
-### 5. Verify the installation
+- [Download the latest ZIP](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.zip)
+- [Download the DLL](https://github.com/TheFool77777/GoghUnlimitedText/releases/latest/download/GoghUnlimitedText.dll)
+- [Download MelonLoader Installer](https://github.com/LavaGang/MelonLoader.Installer/releases)
 
-Start gogh again. Open the newest file in `MelonLoader\Logs\` and search for:
+## Check that it works
+
+Open the game and type a long message in chat, your profile, or a task field. If the text is no longer cut off, the mod is working.
+
+You can also open `MelonLoader\Logs` and search for:
 
 ```text
 GoghUnlimitedText 0.1.0 loaded.
 ```
 
-That line confirms that the mod loaded.
+## Troubleshooting
 
-## Configuration
+### I cannot find the Mods folder
 
-The configuration file is usually:
+Launch the game once with MelonLoader, reach the main screen, and close it. The folder will be created automatically.
+
+### The mod does not work
+
+Make sure the file is here:
 
 ```text
-UserData\MelonPreferences.cfg
+Mods\GoghUnlimitedText.dll
 ```
 
-```toml
-[GoghUnlimitedText]
-Enabled = true
-VerboseLog = false
+Then launch the game again.
+
+### The text field did not get bigger
+
+The mod removes the input limit. The game's original field size stays the same, but you can still enter the full text.
+
+## Uninstall
+
+Close the game and delete this file:
+
+```text
+Mods\GoghUnlimitedText.dll
 ```
 
-Set `Enabled = false` to disable the mod. Set `VerboseLog = true` only when troubleshooting.
+## Author
 
-## Uninstall and troubleshooting
-
-Close the game and delete `Mods\GoghUnlimitedText.dll`. MelonLoader does not need to be removed.
-
-If nothing changes, confirm that the DLL is in `Mods`, that MelonLoader has successfully launched once, and that the latest log contains `GoghUnlimitedText`. If the game crashes, remove the DLL first and attach the latest log to a GitHub Issue without passwords or private data.
-
-Game updates can rename internal classes and may require a mod update. The tested combination is gogh `3.2.3` with MelonLoader `0.7.3`.
-
-## Building from source
-
-You need Windows, the .NET 8 SDK, a MelonLoader-installed copy of gogh, and one successful launch of the game. Copy `Gogh.props.example` to `Gogh.props`, set `GoghDir`, then run:
-
-```powershell
-dotnet build GoghUnlimitedText.csproj -c Release
-```
-
-The DLL is written to `bin\Release\GoghUnlimitedText.dll`. Use `-p:DeployToGame=true` to copy it into the local `Mods` folder.
+**TheFool77777**
 
 ## License
 
-MIT License. See [LICENSE](LICENSE). Download MelonLoader from its official project only.
+[MIT License](LICENSE)
