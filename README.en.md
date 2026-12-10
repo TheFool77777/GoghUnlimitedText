@@ -70,7 +70,7 @@ Open the game and type a long message in chat, your profile, or a task field. If
 You can also open `MelonLoader\Logs` and search for:
 
 ```text
-GoghUnlimitedText 0.1.0 loaded.
+GoghUnlimitedText 0.2.0 loaded.
 ```
 
 ## Troubleshooting

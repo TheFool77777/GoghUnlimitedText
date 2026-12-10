@@ -70,7 +70,7 @@ gogh 文件夹\Mods\GoghUnlimitedText.dll
 也可以在 `MelonLoader\Logs` 中搜索：
 
 ```text
-GoghUnlimitedText 0.1.0 loaded.
+GoghUnlimitedText 0.2.0 loaded.
 ```
 
 ## 常见问题

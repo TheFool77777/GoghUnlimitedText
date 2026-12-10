@@ -14,7 +14,7 @@ namespace GoghUnlimitedText
     public sealed class GoghUnlimitedTextMod : MelonMod
     {
         public const string Name = "GoghUnlimitedText";
-        public const string Version = "0.1.0";
+        public const string Version = "0.2.0";
 
         private static MelonPreferences_Entry<bool> _enabled;
         private static MelonPreferences_Entry<bool> _verboseLog;

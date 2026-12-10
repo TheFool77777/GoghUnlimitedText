@@ -70,7 +70,7 @@ gogh フォルダー\Mods\GoghUnlimitedText.dll
 `MelonLoader\Logs` を開き、次の行を検索しても確認できます：
 
 ```text
-GoghUnlimitedText 0.1.0 loaded.
+GoghUnlimitedText 0.2.0 loaded.
 ```
 
 ## よくある質問

@@ -14,7 +14,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <GoghUnlimitedTextVersion>0.1.0</GoghUnlimitedTextVersion>
+    <GoghUnlimitedTextVersion>0.2.0</GoghUnlimitedTextVersion>
     <Authors>TheFool77777</Authors>
     <RepositoryUrl>https://github.com/TheFool77777/GoghUnlimitedText</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
