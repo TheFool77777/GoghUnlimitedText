@@ -101,6 +101,15 @@ Close the game and delete this file:
 Mods\GoghUnlimitedText.dll
 ```
 
+## More mods
+
+Other gogh mods. They all install the same way — drop the DLLs into the same `Mods` folder and use them together:
+
+| Mod | What it does | Download |
+|---|---|---|
+| [freecam](https://github.com/TheFool77777/freecam) | Lifts the room camera bounds so you can zoom out and move freely, in solo and multiplayer rooms | [ZIP](https://github.com/TheFool77777/freecam/releases/latest/download/freecam.zip) |
+| [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | Shows your and your roommates' missions above the desktop companion; click yours to edit it | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
+
 ## Author
 
 **TheFool77777**

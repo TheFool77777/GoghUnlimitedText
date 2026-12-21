@@ -101,6 +101,15 @@ Mods\GoghUnlimitedText.dll
 Mods\GoghUnlimitedText.dll
 ```
 
+## ほかの Mod
+
+ほかの gogh 向け Mod です。導入方法はどれも同じで、同じ `Mods` フォルダに DLL を入れれば一緒に使えます：
+
+| Mod | 内容 | ダウンロード |
+|---|---|---|
+| [freecam](https://github.com/TheFool77777/freecam) | ルームのカメラ範囲の制限をなくし、ソロでもマルチでも自由に引いたり動かしたりできます | [ZIP](https://github.com/TheFool77777/freecam/releases/latest/download/freecam.zip) |
+| [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | デスクトップマスコットで自分とルームメイトのミッションを頭の上に表示、クリックで編集できます | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
+
 ## 作者
 
 **TheFool77777**

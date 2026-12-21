@@ -101,6 +101,15 @@ Mods\GoghUnlimitedText.dll
 Mods\GoghUnlimitedText.dll
 ```
 
+## 其他模组
+
+其他 gogh 模组，安装方式都一样，把 DLL 放进同一个 `Mods` 文件夹就能一起使用：
+
+| 模组 | 内容 | 下载 |
+|---|---|---|
+| [freecam](https://github.com/TheFool77777/freecam) | 突破房间的镜头边界，单人房与多人房都能自由拉远、移动视角 | [ZIP](https://github.com/TheFool77777/freecam/releases/latest/download/freecam.zip) |
+| [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | 桌宠模式头上显示自己和室友的任务，点一下就能直接修改 | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
+
 ## 作者
 
 **TheFool77777**
