@@ -107,6 +107,8 @@ Mods\GoghUnlimitedText.dll
 
 | 模组 | 内容 | 下载 |
 |---|---|---|
+| [GoghShaders](https://github.com/TheFool77777/GoghShaders) | 更漂亮的天空、海和灯光，还多了下雪和烟火两种天气 | [ZIP](https://github.com/TheFool77777/GoghShaders/releases/latest/download/GoghShaders.zip) |
+| [GoghOptimizer](https://github.com/TheFool77777/GoghOptimizer) | 让游戏更顺、更省资源，帧数更高、进房间更快，还修了几个官方小问题 | [ZIP](https://github.com/TheFool77777/GoghOptimizer/releases/latest/download/GoghOptimizer.zip) |
 | [freecam](https://github.com/TheFool77777/freecam) | 突破房间的镜头边界，单人房与多人房都能自由拉远、移动视角 | [ZIP](https://github.com/TheFool77777/freecam/releases/latest/download/freecam.zip) |
 | [GoghPetChat](https://github.com/TheFool77777/GoghPetChat) | 桌宠模式头上显示自己和室友的任务，点一下就能直接修改 | [ZIP](https://github.com/TheFool77777/GoghPetChat/releases/latest/download/GoghPetChat.zip) |
 
